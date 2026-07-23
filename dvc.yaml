@@ -1,0 +1,19 @@
+stages:
+  fetch:
+    cmd: python stages/fetch.py
+    deps:
+      - stages/fetch.py
+    outs:
+      - upstream/so.owl
+      - upstream/acquisition.json
+  build:
+    cmd: python stages/build.py
+    deps:
+      - stages/build.py
+      - upstream/so.owl
+      - upstream/acquisition.json
+    outs:
+      - brick/so.nt
+      - health/source-coverage.json
+      - health/ontology-policy.json
+      - health/build-status.json

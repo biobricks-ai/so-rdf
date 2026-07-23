@@ -1,0 +1,22 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@id": "https://biobricks.ai/brick/so-rdf",
+  "@type": "dcat:Dataset",
+  "dcterms:title": "Sequence Ontology RDF BioBrick",
+  "dcterms:description": "Deterministic N-Triples projection of the complete authoritative Sequence Ontology OWL release.",
+  "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "prov:wasDerivedFrom": {
+    "@id": "http://purl.obolibrary.org/obo/so.owl"
+  },
+  "dcat:distribution": {
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/so.nt",
+    "dcat:mediaType": "application/n-triples"
+  }
+}

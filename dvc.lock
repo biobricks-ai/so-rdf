@@ -1,0 +1,50 @@
+schema: '2.0'
+stages:
+  fetch:
+    cmd: python stages/fetch.py
+    deps:
+    - path: stages/fetch.py
+      hash: md5
+      md5: 78de81229106d56d22cf318cf356c628
+      size: 1342
+    outs:
+    - path: upstream/acquisition.json
+      hash: md5
+      md5: 25e57b6bf683999e9b814b1663fc6355
+      size: 445
+    - path: upstream/so.owl
+      hash: md5
+      md5: 640d616769df013379c68d6a39663f98
+      size: 3967865
+  build:
+    cmd: python stages/build.py
+    deps:
+    - path: stages/build.py
+      hash: md5
+      md5: 53aa72149806dea55fa42d99f4ca55b4
+      size: 2665
+    - path: upstream/acquisition.json
+      hash: md5
+      md5: 25e57b6bf683999e9b814b1663fc6355
+      size: 445
+    - path: upstream/so.owl
+      hash: md5
+      md5: 640d616769df013379c68d6a39663f98
+      size: 3967865
+    outs:
+    - path: brick/so.nt
+      hash: md5
+      md5: 98936d3003e468571d3fbcd151513799
+      size: 6240038
+    - path: health/build-status.json
+      hash: md5
+      md5: 189248b6921bf6a944559c36d2f01fbf
+      size: 488
+    - path: health/ontology-policy.json
+      hash: md5
+      md5: 6c6e231544592130d828940b1d392ee8
+      size: 174
+    - path: health/source-coverage.json
+      hash: md5
+      md5: 7f0d0906c2d66cc5048ebffba945b93a
+      size: 269

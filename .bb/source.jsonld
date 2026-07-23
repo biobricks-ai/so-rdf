@@ -1,0 +1,33 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "spdx": "http://spdx.org/rdf/terms#"
+  },
+  "@id": "http://purl.obolibrary.org/obo/so.owl",
+  "@type": "dcat:Dataset",
+  "dcterms:title": "Sequence Ontology",
+  "dcterms:publisher": {
+    "@id": "https://www.sequenceontology.org/"
+  },
+  "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dcat:landingPage": {
+    "@id": "https://github.com/The-Sequence-Ontology/SO-Ontologies"
+  },
+  "dcat:distribution": {
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": {
+      "@id": "https://purl.obolibrary.org/obo/so.owl"
+    },
+    "dcat:mediaType": "application/rdf+xml",
+    "spdx:checksum": {
+      "@type": "spdx:Checksum",
+      "spdx:algorithm": "spdx:checksumAlgorithm_sha256",
+      "spdx:checksumValue": "f53c3005ea3c3b6756fa00ec709acc90e7daad8151720d09881523ede55a3366"
+    }
+  },
+  "dcterms:hasVersion": "2024-11-18"
+}
